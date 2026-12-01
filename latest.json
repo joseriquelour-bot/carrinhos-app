@@ -1,25 +1,25 @@
 {
-  "versao": "2.3.4",
-  "notas": "Trocada a peca que conecta no WhatsApp (agora Baileys) - corrige fotos que nao baixavam de contatos migrados para o novo formato de identificacao (LID) do WhatsApp.",
+  "versao": "2.3.5",
+  "notas": "Corrige o QR code do WhatsApp que parou de aparecer apos atualizacao do WhatsApp. Propagandas (mensagens com link ou textos longos) nao viram mais pedido. A tela Nomes dos clientes passa a funcionar em computadores que bloqueiam o navegador do pacote.",
   "motor": "n24.20|c146|3",
   "win_completo": {
-    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.4/carrinhos-win-2.3.4.zip",
-    "sha256": "434dabac3517f40bb2b0fbbe5fe716f38c1849d19dccfb891a85d2dbf96f8a90",
-    "tamanho": 274607002
+    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.5/carrinhos-win-2.3.5.zip",
+    "sha256": "4c413a431100d2dbcc02706a47e24aee0c7cd54b7de1c64f834c5b2975794d41",
+    "tamanho": 274607956
   },
   "win_codigo": {
-    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.4/carrinhos-win-codigo-2.3.4.zip",
-    "sha256": "6df30f9b863071b439de99943c34cdd7d02d91f371d592e0a840411bb3b74253",
-    "tamanho": 210104
+    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.5/carrinhos-win-codigo-2.3.5.zip",
+    "sha256": "0719968db2f9e17d348bcb558f0df002a245e7ec62165a9aff2d81b41308bb9b",
+    "tamanho": 211058
   },
   "mac_completo": {
-    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.4/carrinhos-mac-2.3.4.tar.gz",
-    "sha256": "c8e605624bd6cf936e8114d0cd5c9cdd6c69c6abce349ebcebbc05545fa0dbb4",
-    "tamanho": 257639391
+    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.5/carrinhos-mac-2.3.5.tar.gz",
+    "sha256": "671131e3fd34750588f6ed3778bfb867650f3e27f25456d4ef7fa0f1691531d5",
+    "tamanho": 259212625
   },
   "mac_codigo": {
-    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.4/carrinhos-mac-codigo-2.3.4.tar.gz",
-    "sha256": "215ae0b8be4c6898554b30878295a83e876145709249a22e18c330bd53982360",
-    "tamanho": 280413
+    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.5/carrinhos-mac-codigo-2.3.5.tar.gz",
+    "sha256": "34c12289a31452562136c4a9555f5a2929f7d4df5a3fa38c13755b694b77bb75",
+    "tamanho": 281471
   }
 }
