@@ -1,25 +1,25 @@
 {
-  "versao": "2.3.5",
-  "notas": "Corrige o QR code do WhatsApp que parou de aparecer apos atualizacao do WhatsApp. Propagandas (mensagens com link ou textos longos) nao viram mais pedido. A tela Nomes dos clientes passa a funcionar em computadores que bloqueiam o navegador do pacote.",
+  "versao": "2.3.6",
+  "notas": "A busca espera o WhatsApp terminar de mandar as mensagens, então os pedidos vêm de primeira. O botão Buscar fica travado até a busca acabar, e se demorar demais o app avisa e libera o botão.",
   "motor": "n24.20|c146|3",
   "win_completo": {
-    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.5/carrinhos-win-2.3.5.zip",
-    "sha256": "4c413a431100d2dbcc02706a47e24aee0c7cd54b7de1c64f834c5b2975794d41",
-    "tamanho": 274607956
+    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.6/carrinhos-win-2.3.6.zip",
+    "sha256": "fd08965981278db453cb90d7117187d9f956aeaf75921fa6a61e70b0f74f7fb2",
+    "tamanho": 274611477
   },
   "win_codigo": {
-    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.5/carrinhos-win-codigo-2.3.5.zip",
-    "sha256": "0719968db2f9e17d348bcb558f0df002a245e7ec62165a9aff2d81b41308bb9b",
-    "tamanho": 211058
+    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.6/carrinhos-win-codigo-2.3.6.zip",
+    "sha256": "80de4bb43497639204804f34d73aba64ffa24cbccb19817e45a7eb47e10bb973",
+    "tamanho": 214579
   },
   "mac_completo": {
-    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.5/carrinhos-mac-2.3.5.tar.gz",
-    "sha256": "671131e3fd34750588f6ed3778bfb867650f3e27f25456d4ef7fa0f1691531d5",
-    "tamanho": 259212625
+    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.6/carrinhos-mac-2.3.6.tar.gz",
+    "sha256": "b898116b06811e9b282e11725a9be02dbcaa25b6e83fad70c364c4bb8e597291",
+    "tamanho": 259215792
   },
   "mac_codigo": {
-    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.5/carrinhos-mac-codigo-2.3.5.tar.gz",
-    "sha256": "34c12289a31452562136c4a9555f5a2929f7d4df5a3fa38c13755b694b77bb75",
-    "tamanho": 281471
+    "url": "https://github.com/joseriquelour-bot/carrinhos-app/releases/download/v2.3.6/carrinhos-mac-codigo-2.3.6.tar.gz",
+    "sha256": "75cb50058afa2ff0edd51f1c4b56310f46be91cafb229eb1e8970965c4541448",
+    "tamanho": 284770
   }
 }
